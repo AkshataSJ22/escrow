@@ -1,0 +1,36 @@
+:root{
+--bg: #0f1724;
+--card: #0b1220;
+--accent: #7c3aed;
+--accent2: #06b6d4;
+--muted: #9aa4b2;
+}
+
+
+*{box-sizing:border-box;font-family:Inter, system-ui, Arial, sans-serif}
+html,body,#root{height:100%;margin:0}
+body{background:linear-gradient(180deg,#071025 0%, #071a2a 100%);color:#e6eef6}
+.app-root{min-height:100vh;display:flex;flex-direction:column}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 28px;background:linear-gradient(90deg, rgba(255,255,255,0.03), transparent);border-bottom:1px solid rgba(255,255,255,0.03)}
+.brand{font-weight:700;font-size:20px;color:var(--accent)}
+.links{display:flex;gap:14px;align-items:center}
+.links a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:8px}
+.links a.active{background:rgba(255,255,255,0.04);color:#fff}
+.pill{background:linear-gradient(90deg,var(--accent),var(--accent2));padding:6px 10px;border-radius:12px;color:#012}
+.container{padding:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,0.6);}
+.center-card{max-width:520px;margin:30px auto;text-align:center}
+.form{display:flex;flex-direction:column;gap:10px}
+input{padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+label{font-size:13px;color:var(--muted);text-align:left}
+.btn{padding:8px 12px;border-radius:10px;border:none;cursor:pointer}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#012}
+.btn.ghost{background:transparent;color:var(--muted);border:1px solid rgba(255,255,255,0.03)}
+.btn.small{padding:6px 8px;font-size:13px}
+.stock-card{display:flex;flex-direction:column;gap:8px}
+.stock-header{display:flex;justify-content:space-between;align-items:center}
+.price{font-size:20px;font-weight:700;color:#fff}
+.chart-area{height:140px}
+.muted{color:var(--muted);font-size:13px}
+.h2{margin:0}
